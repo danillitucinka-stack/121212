@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SandboxGame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c46574163419a5c0a3d7ba28968ae5b04c85117")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c96ef2ac6ac8fb86c67846b605a92cf8a87cc461")]
 [assembly: System.Reflection.AssemblyProductAttribute("SandboxGame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SandboxGame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
